@@ -1,0 +1,15 @@
+owner: "54575689"
+team: "15698298"
+lastUpdatedBy: "54575689"
+lastRevision: 1778098591000
+name: DEV POSTMAN
+color: 0
+values:
+  - key: Нашассылка
+    value: ""
+    enabled: true
+  - key: Покемонайди
+    value: ""
+    enabled: true
+createdAt: 2026-05-06T20:12:56.000Z
+updatedAt: 2026-05-06T20:16:31.000Z

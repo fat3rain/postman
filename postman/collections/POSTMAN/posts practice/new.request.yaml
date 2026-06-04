@@ -1,0 +1,31 @@
+$kind: http-request
+url: https://jsonplaceholder.typicode.com/posts
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"user_id\":26042004,\r
+
+    \    \"title\": \"Рассказ о себе\",\r
+
+    \    \"body\": \"Меня зовут Даниил, мне 22 года, я учусь в ГУУ\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Создался новый участник с постом\", ()=>{\r
+
+      \    pm.response.to.have.status(201);\r
+
+      \    \r
+
+      })\r
+
+      pm.test(\"Название поста есть\", ()=>{\r
+
+      \    pm.expect(pm.response.json()).to.have.property(\"title\");\r
+
+      })"
+    language: text/javascript
+order: 3000

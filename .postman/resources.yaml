@@ -1,0 +1,14 @@
+workspace:
+  id: 56930aad-03d5-41e8-8e8d-754d9f096961
+localResources:
+  collections:
+    - ../postman/collections/POSTMAN
+  environments:
+    - ../postman/environments/jsonplaceholder-posts.environment.yaml
+    - ../postman/environments/DEV POSTMAN.environment.yaml
+cloudResources:
+  collections:
+    ../postman/collections/POSTMAN: 54575689-cbe491c6-5d5d-4814-8121-d5f0673bb03f
+  environments:
+    ../postman/environments/jsonplaceholder-posts.environment.yaml: 54575689-ccb551c1-12a1-4a5e-a3dc-d725d23f59a6
+    ../postman/environments/DEV POSTMAN.environment.yaml: 54575689-f886255b-55f8-42e6-8130-6c91b63d8033

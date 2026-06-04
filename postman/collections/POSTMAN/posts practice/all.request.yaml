@@ -1,0 +1,32 @@
+$kind: http-request
+url: "{{base_url}}"
+method: GET
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Статус код 200, все ок\", ()=>{\r
+
+      \    pm.response.to.have.status(200);\r
+
+      \    \r
+
+      })\r
+
+      \r
+
+      pm.test(\"Вернулся массив постов\", ()=>{\r
+
+      \    pm.expect(pm.response.json()).to.be.an('array')\r
+
+      })\r
+
+      \r
+
+      pm.test(\"Количество элементов больше 10\", ()=>{\r
+
+      \    pm.expect(pm.response.json()).length > 10;\r
+
+      })\r
+
+      \r\n"
+    language: text/javascript
+order: 1000

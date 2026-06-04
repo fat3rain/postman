@@ -1,0 +1,15 @@
+owner: "54575689"
+team: "15698298"
+lastUpdatedBy: "54575689"
+lastRevision: 1780600816000
+name: jsonplaceholder/posts
+color: null
+values:
+  - key: base_url
+    value: ""
+    enabled: true
+  - key: new_id
+    value: ""
+    enabled: true
+createdAt: 2026-06-04T19:18:06.000Z
+updatedAt: 2026-06-04T19:20:16.000Z

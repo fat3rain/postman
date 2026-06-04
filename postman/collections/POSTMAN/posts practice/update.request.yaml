@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{base_url}}/2"
+method: PUT
+body:
+  type: json
+  content: "{\r\n    \"title\": \"postman\"\r\n}"
+order: 4000
